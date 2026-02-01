@@ -164,6 +164,69 @@ Prompt8:
 1 构图方式：构图为前置镜头自拍，镜头略偏斜
 2 自由度要求：姿势随机，角度随意，构图随意，动作随性
 
+
+prompt9、10、11：
+1、a young Asian woman sitting on the upper bunk bed in a dormitory room, 
+low angle shot from near the floor, extreme wide angle perspective, 
+one leg down and one boot lifted toward the camera, 
+the sole of the black knee-high boot dominating the foreground, 
+thick white rubber sole with clear tread details, 
+military-style black uniform jacket with gold epaulettes and sleeve stripes, 
+white shirt collar, black leather knee-high boots, 
+slim body, pale skin, delicate facial features, straight black hair with bangs, 
+cold and indifferent expression, resting her face on one hand, 
+looking directly at the camera, 
+strong flash photography, high contrast lighting, 
+realistic photography style, sharp focus, 
+dramatic perspective distortion, 
+student dormitory interior, metal bunk bed, minimal environment, 
+cinematic realism, ultra-detailed, high resolution, 4k quality
+
+
+2、A young East Asian woman sitting on the top bunk of a metal bunk bed in a small, minimal dormitory room.
+The camera is placed very low, near the floor, using an extreme low-angle perspective.
+One of her legs is extended forward, with the sole of her black knee-high leather boot extremely close to the camera, dominating the foreground.
+The boot sole is dirty and worn, with visible tread patterns and dust details, appearing slightly out of focus due to depth of field.
+
+She is wearing a black military-style uniform jacket with gold epaulettes, gold sleeve stripes, decorative buttons, and embroidered patches on the arms.
+The uniform has a structured, formal design, paired with black knee-high boots made of glossy leather.
+
+Her posture is relaxed yet confident: one knee bent, the other leg stretched toward the camera.
+She rests her face lightly on one hand, elbow on her knee, with a calm, neutral, slightly aloof expression.
+
+She has straight black hair with soft bangs framing her face, pale skin, and natural makeup with subtle lipstick.
+Her gaze is directed slightly downward toward the camera, reinforcing the dominant low-angle composition.
+
+The room is simple and modern: white walls, a metal bed frame, a thin mattress with light-colored bedding, and minimal visible furniture.
+Lighting is harsh, direct flash lighting, creating strong highlights, sharp shadows, and a cool color temperature.
+
+Photorealistic style, high detail, realistic proportions, shallow depth of field, cinematic composition, wide-angle lens effect, documentary-style realism.
+
+
+
+3、A young East Asian woman sitting on the edge of the top bunk of a simple metal bunk bed in a plain, minimal indoor room.
+The camera is positioned extremely low, near floor level, creating a strong low-angle, forced-perspective composition.
+
+One leg is bent and resting on the bed, while the other leg is extended forward, with the sole of her black knee-high leather boot facing directly toward the camera and occupying a large portion of the foreground.
+The boot sole is visibly worn and dirty, with deep, rugged tread patterns and realistic texture details.
+
+She is wearing a black military-style uniform jacket with a structured silhouette, gold buttons, gold epaulettes, gold braided shoulder cords, and gold sleeve stripes.
+Under the jacket, she wears a white dress shirt and a black tie.
+The uniform skirt is short, revealing her thighs as she sits.
+
+Her posture is relaxed and composed.
+She rests her chin lightly on one hand, elbow supported on her knee, conveying a calm, neutral, slightly introspective expression.
+
+She has a straight, chin-length black bob haircut with soft bangs.
+Her face has natural proportions, pale skin, minimal makeup, soft lips, and a youthful appearance.
+Her eyes are looking slightly downward, not directly at the viewer.
+
+The background is clean and uncluttered: white walls, a white metal bed frame, a thin mattress with light-colored bedding.
+
+Lighting is soft, even indoor lighting with a slightly cool tone, minimal shadows, no dramatic highlights.
+
+Photorealistic style, realistic human anatomy, natural skin texture, high detail, shallow depth of field, wide-angle lens effect, documentary-style realism, unposed candid feeling.
+
 六、光线与质感
 1 明暗关系：昏暗，运用伦勃朗光凸显立体轮廓
 2 画面质感：整体氛围真实平静，毫无修饰感，呈现日常快照风格
